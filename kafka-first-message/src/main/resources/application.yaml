@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: kafka-first-message
+
+  kafka:
+    consumer:
+      auto-offset-reset: earliest
